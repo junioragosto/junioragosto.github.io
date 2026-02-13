@@ -3,45 +3,161 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>知识库构建中...</title>
+    <title>公告：关于频道未来规划与独立社区建设 (v2.0)</title>
+    <meta name="description" content="关于频道未来规划与独立社区建设的公告">
     <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #3498db;
+            --bg-color: #f8f9fa;
+            --card-bg: #ffffff;
+            --text-color: #333;
+            --text-secondary: #666;
+        }
+
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.8;
+            color: var(--text-color);
+            background-color: var(--bg-color);
             margin: 0;
-            background-color: #f5f5f7;
-            color: #1d1d1f;
+            padding: 20px;
         }
+
         .container {
-            text-align: center;
-            padding: 2rem;
-            background: white;
+            max-width: 800px;
+            margin: 40px auto;
+            background: var(--card-bg);
+            padding: 40px;
             border-radius: 12px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
         }
-        h1 { margin-bottom: 0.5rem; }
-        p { color: #86868b; }
-        .loader {
-            border: 4px solid #f3f3f3;
-            border-top: 4px solid #000;
-            border-radius: 50%;
-            width: 30px;
-            height: 30px;
-            animation: spin 1s linear infinite;
-            margin: 20px auto;
+
+        h1 {
+            font-size: 24px;
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--bg-color);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
         }
-        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+
+        h2 {
+            font-size: 18px;
+            color: var(--primary-color);
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        p {
+            margin-bottom: 15px;
+            color: var(--text-secondary);
+            text-align: justify;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin-bottom: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+            color: var(--text-secondary);
+        }
+
+        strong {
+            color: var(--text-color);
+            font-weight: 600;
+        }
+
+        .highlight-box {
+            background-color: #f1f8ff;
+            border-left: 4px solid var(--accent-color);
+            padding: 15px 20px;
+            margin: 20px 0;
+            font-size: 0.95em;
+            color: #24292e;
+        }
+
+        .footer {
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            font-size: 0.9em;
+            color: #888;
+            text-align: center;
+        }
+
+        .contact-btn {
+            display: inline-block;
+            margin-top: 10px;
+            color: var(--accent-color);
+            text-decoration: none;
+            border-bottom: 1px dashed var(--accent-color);
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+                margin: 10px auto;
+            }
+        }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>平台构建中</h1>
-        <p>System Upgrading... Please wait.</p>
-        <div class="loader"></div>
-        <p style="font-size: 12px; margin-top: 20px;">Powered by GitHub Pages</p>
+
+<div class="container">
+    <h1>【公告】关于频道未来规划与独立社区建设 (v2.0)</h1>
+
+    <div class="highlight-box">
+        <p style="margin:0;">
+            <strong>背景说明：</strong> 鉴于近期平台规则对“高频、工具化”内容的限制，当前频道面临转型。同时，随着视频存量突破 5000 个（且多为 6 小时以上长视频），在 YouTube 现有的后台机制下，维护、检索和更新都变得极度困难。
+        </p>
     </div>
+
+    <p>为了保证内容的可持续性和数据的完整性，我决定搭建一个<strong>非开放注册的独立社区</strong>。YouTube 依然会保持一定程度的发布以吸引新观众。未来规划如下：</p>
+
+    <h2>一、独立视频/播客平台（基础设施）</h2>
+    <p>在这个平台下，不仅是对过去作品的备份，更是系统化的重制与整理：</p>
+    <ul>
+        <li><strong>内容重制：</strong> 随着技术迭代，我拥有了更自然的语音模型。未来将对过去很多优秀的作品采用新模型重新制作；同时优化长音频的章节切分。</li>
+        <li><strong>完整播放体验：</strong> 提供类似 YouTube 的播放列表、评论、点赞/踩、收藏、历史记录及关注功能。</li>
+        <li><strong>RSS 订阅支持：</strong> 支持泛用型播客客户端订阅，方便听众在任意平台收听。</li>
+        <li><strong>跨媒介关联：</strong> 将视频/音频和文本进行强关联，实现“听读同步”。</li>
+    </ul>
+
+    <h2>二、制作能力开放</h2>
+    <p>不再只是我生产内容，我将开放后台的制作能力给社区成员：</p>
+    <ul>
+        <li><strong>云端生成：</strong> 会员可提交文本，由我的后台服务器（基于高性能 GPU 集群）代为生成音频、字幕、视频。</li>
+        <li><strong>内容共享：</strong> 用户可以作为“创作者”，将生成的内容在社区内公开，供其他用户观看/收听。</li>
+    </ul>
+
+    <h2>三、在线协作</h2>
+    <p>我们需要共同维护一个高质量的中文语料库，这也是平台的核心价值之一：</p>
+    <ul>
+        <li><strong>文本校对：</strong> 针对大量扫描版 PDF（非文字版），OCR 识别后的文本需要人工校对和整理，以确保内容的准确性。</li>
+        <li><strong>数据标注：</strong> 选定声音素材后，大家一起对音频进行标记（断句、重音等），用于训练更优质、更具情感的声音模型，以朗读特定的文本。</li>
+    </ul>
+
+    <h2>四、频道运营调整</h2>
+    <ul>
+        <li><strong>老频道（当前频道）：</strong> 保持现状，作为历史归档和精选内容展示，也会持续更新作品，但频率会调整。</li>
+        <li><strong>新频道（规划中）：</strong> 将发布一些新的作品和技术演示。该频道不再批量发布，以免再次触发平台“重复内容”规则。</li>
+    </ul>
+
+    <hr style="border: 0; border-top: 1px solid #eee; margin: 30px 0;">
+
+    <p><strong>最后：</strong></p>
+    <p>由于构想比较宏大（涉及大量前端/后端开发工作、算力部署、存储成本等），一时半会儿不可能完全完善，请大家多一点耐心和谅解。</p>
+    
+    <p>如果有愿意一起参与平台建设的朋友（无论是技术开发、内容整理还是运营建议），欢迎联系我。</p>
+
+    <div class="footer">
+        <p>&copy; 2026 知识库构建计划. All Rights Reserved.</p>
+        <a href="https://t.me/JuniorAgosto" class="contact-btn">联系我 / Join Us</a>
+    </div>
+</div>
+
 </body>
 </html>
